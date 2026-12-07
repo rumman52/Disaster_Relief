@@ -1,0 +1,7 @@
+MISSIONS 6
+MissionA 480 600
+MissionB 540 660
+MissionC 600 720
+MissionD 660 840
+MissionE 720 780
+MissionF 780 900

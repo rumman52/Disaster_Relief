@@ -1,0 +1,12 @@
+CAMPS 4
+CampA
+CampB
+CampC
+CampD
+LINKS 6
+CampA CampB 4000
+CampA CampC 2000
+CampB CampD 3000
+CampC CampD 7000
+CampA CampD 8000
+CampB CampC 9000

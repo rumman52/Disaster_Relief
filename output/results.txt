@@ -1,0 +1,62 @@
+Disaster Relief & Rescue Operation Planner - Operation Report
+Scenario directory: data/sample
+Academic planning aid for prepared scenarios. Results depend on the supplied data.
+Units: travel minutes, camp cost units, kilograms, assigned supply value, mission times HH:MM.
+Calculations: 7
+
+Calculation 1
+BFS (Breadth-First Search)
+Base: BASE
+Visit order: BASE -> A -> B -> C -> D
+Reachable locations (including base): 5
+Unreachable: E
+
+Calculation 2
+DFS (Depth-First Search)
+Base: BASE
+Visit order: BASE -> A -> C -> B -> D
+Reachable locations (including base): 5
+Unreachable: E
+
+Calculation 3
+Dijkstra (fastest route)
+Source: BASE
+Destination: C
+Path: BASE -> B -> C
+Total travel time: 25 minutes
+
+Calculation 4
+Dijkstra (fastest route)
+Source: BASE
+Destination: E
+No route from BASE to E using open roads.
+
+Calculation 5
+Kruskal (camp connections)
+Connected: yes (minimum spanning tree)
+Selected links (3):
+  CampA -- CampC: 2000 cost units
+  CampB -- CampD: 3000 cost units
+  CampA -- CampB: 4000 cost units
+Total cost: 9000 cost units
+Components: 1
+  Component 1: CampA, CampB, CampC, CampD
+
+Calculation 6
+0/1 Knapsack (rescue supplies)
+Capacity: 100 kg
+Selected items: Medicine, Water, Blankets
+Total weight: 100 kg
+Total value: 135
+Unused capacity: 0 kg
+
+Calculation 7
+Activity Selection (one team, fixed intervals)
+Selected missions (4):
+  MissionA 08:00-10:00
+  MissionC 10:00-12:00
+  MissionE 12:00-13:00
+  MissionF 13:00-15:00
+Excluded missions (2):
+  MissionB 09:00-11:00
+  MissionD 11:00-14:00

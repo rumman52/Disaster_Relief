@@ -1,0 +1,7 @@
+CAPACITY 100
+SUPPLIES 5
+Medicine 30 60
+Water 50 50
+Food 40 40
+Equipment 60 70
+Blankets 20 25
